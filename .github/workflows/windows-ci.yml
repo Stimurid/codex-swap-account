@@ -39,3 +39,4 @@ jobs:
             artifacts/CodexProfileOverlay-win-x64-portable.zip
             artifacts/CodexSwapAccount-win-x64-setup.exe
             artifacts/SHA256SUMS.txt
+          retention-days: 1
